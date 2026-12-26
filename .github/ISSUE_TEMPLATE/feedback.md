@@ -1,13 +1,14 @@
 ---
-name: Field note
-about: Tell us what changed or where the conversation lost you.
+name: Share a decision
+about: Tell us what the skill helped you see or where it lost you.
 title: ""
 ---
 
 <!--
-One sentence is enough. This issue is public. Please omit names, private details, and sensitive project information.
+A sentence is enough. Issues are public. Omit personal, client and project details.
 
-What were you planning to do?
-Which question or comparison helped, or felt like a stretch?
-What did you actually do next?
+What idea or choice did you bring?
+What did the research or a new possibility change, if anything?
+Did Codex narrow the experience or pick an architecture too soon?
+What did you decide to do next?
 -->
