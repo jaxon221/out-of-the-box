@@ -1,0 +1,4 @@
+interface:
+  display_name: "Out of the Box"
+  short_description: "Borrow ideas from other fields and test one user decision"
+  default_prompt: "Use $out-of-the-box to explore my idea across fields, then ask one question at a time about the user's experience."
