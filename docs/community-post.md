@@ -1,22 +1,26 @@
-# I built a Codex skill for the moment when an idea is still vague
+# I built a Codex skill to explore an idea before committing to it
 
-When I type “I want to build an app that helps people think better,” it’s surprisingly easy to end up discussing screens and databases before I know what “better” means.
+What happens when the first idea in a brainstorm takes up the entire meeting?
 
-I made **Out of the Box** to give myself more to react to. It starts by looking at real products, people’s experiences and other ways of approaching the problem. It brings back sources and a few directions I might have missed.
+I built **Out of the Box** to see what I might be missing before I commit to a design. Here’s a fictional example. A concert promoter’s team has a prototype that generates twenty ideas from a brief. They describe their goal to Codex.
 
-Here’s a fictional run with that prompt. The examples are real, and the app ideas are my take on them.
+> `$out-of-the-box` I want to build an AI brainstorming tool that helps teams come up with more creative ideas.
 
-[Project Zero](https://pz.harvard.edu/resources/see-think-wonder) suggests a tool for separating what you see from what you assume. [Kialo](https://support.kialo-edu.com/en/hc/tips-for-students/) suggests mapping a disagreement. [Metaculus](https://www.metaculus.com/faq/) opens up a third possibility, comparing predictions under different conditions.
+Codex starts by looking at how people already brainstorm. [Crazy 8’s](https://designsprintkit.withgoogle.com/methodology/phase3-sketch/crazy-8s) changes the pace. [Miro’s private mode](https://help.miro.com/hc/en-us/articles/9794413310482-Private-mode) changes when you see other people’s ideas. [1-2-4-All](https://www.liberatingstructures.com/1-2-4-all) changes who hears your idea first.
 
-Then the person adds one detail.
+The team is drawn to private notes. One organizer explains why.
 
-> I edit videos. I keep quoting two days for jobs that take four.
+> Last week we asked how to get first-timers to our next show. Our creative director said, “Let’s shoot a short video.” We spent the next hour deciding how to shoot it.
 
-Now there’s a reason to look at how people estimate work. A [method for forecasting projects](https://www.gov.uk/government/publications/optimism-bias-and-contingency-at-homes-england/optimism-bias-and-contingency-at-homes-england-accessible-version) gives us something concrete to try. What if the editor saw the hours from three similar jobs just before sending a quote?
+An AI that speaks first could do exactly what the director did.
 
-The editor already tracks those hours in a private spreadsheet. Once they decide they want that comparison, we can talk about whether to pick the jobs by hand or build something to match them automatically.
+That changes the opening two minutes. Everyone reads the same brief and writes in silence. Then all the ideas appear together. AI can group similar pitches afterward, as long as a lone suggestion like “Play a pop-up gig” stays visible.
 
-That’s the part I care about. The conversation can go somewhere neither of us could have picked from the first sentence.
+Now the team can choose how to run it. They meet every week in one room, with phones and a shared screen. A simple form would work for a trial. For the weekly version, the host opens a web room, everyone scans a QR code, and the host reveals all the notes at once. No install, no accounts.
+
+> We started by building an AI that could generate more ideas.
+>
+> **We ended up designing two minutes of silence.**
 
 [See the four cards and the full conversation on GitHub](https://github.com/jaxon221/out-of-the-box)
 
@@ -26,12 +30,8 @@ To try it, paste this into Codex.
 $skill-installer install https://github.com/jaxon221/out-of-the-box/tree/main/skills/out-of-the-box
 ```
 
-Then start a new chat with an idea of your own, or try this one.
+Start a new chat and type `$out-of-the-box` followed by an idea you’re still figuring out.
 
-```text
-$out-of-the-box I want to build an app that helps people think better.
-```
+**What possibility did it surface that you hadn’t considered?** I’d also love to hear where it jumped to a conclusion. Reply here or [open an issue](https://github.com/jaxon221/out-of-the-box/issues/new?template=feedback.md). Please leave out client details.
 
-**What did it put on the table that you hadn’t considered?** I’d also like to hear if it missed your point or pushed you toward a solution too soon. A sentence here or in a [GitHub issue](https://github.com/jaxon221/out-of-the-box/issues/new?template=feedback.md) is enough. Please leave out client details.
-
-I built this with Codex and used AI to help draft this post.
+I built the skill with Codex and used AI to help draft this post.

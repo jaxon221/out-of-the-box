@@ -1,13 +1,8 @@
 # Out of the Box
 
-**A Codex skill for the moment you have an idea and want to see where it could go.** Give it one sentence. It researches how people already approach the problem, shows you other directions, and follows your reaction. Once you know what someone should experience, it helps you choose how to make that work.
+**A Codex skill for exploring an idea before you build it.** Start with one sentence. Codex researches real examples, shows you other ways to approach the problem, and follows your lead. First you work out what someone should experience. Then you choose an architecture that fits.
 
 [Try it](#try-it) · [Read the skill](skills/out-of-the-box/SKILL.md) · [Community post](docs/community-post.md) · [Share feedback](https://github.com/jaxon221/out-of-the-box/issues/new?template=feedback.md)
-
-<p>
-  <img src="docs/01-out-of-the-box.png" width="48%" alt="Out of the Box. An idea for an app that helps people think better opens into several possible directions.">
-  <img src="docs/02-explore.png" width="48%" alt="Three starting points from research. Examine evidence, map a disagreement, or compare forecasts.">
-</p>
 
 ## Try it
 
@@ -17,56 +12,70 @@ Paste this into a Codex chat to install the skill.
 $skill-installer install https://github.com/jaxon221/out-of-the-box/tree/main/skills/out-of-the-box
 ```
 
-Start a fresh chat. Give it a rough idea, a decision between two options, or something that keeps going wrong.
+Start a new chat with your own idea or try the prompt below.
 
 ```text
-$out-of-the-box I want to build an app that helps people think better.
+$out-of-the-box I want to build an AI brainstorming tool that helps teams come up with more creative ideas.
 ```
 
-Web access lets Codex check examples and link to them. If you prefer to keep the discussion offline, say so. It will work with what you share and label ideas it cannot verify. The conversation follows your language.
+Give Codex web access to check sources, or ask it to stay offline and label unverified ideas. It replies in your language. You can stop at the first round of ideas or keep going until you know what to build.
 
-## Where one sentence can lead
+## One brainstorm, three ways to start
 
-The conversation below is fictional. The sources are real. The product ideas are possibilities you could explore.
-
-**You** — I want to build an app that helps people think better.
-
-**Codex** — I found three quite different things people mean by “think better.” Each suggests a different first screen.
-
-| What I found | What someone could do in your app |
-| --- | --- |
-| [Project Zero’s See, Think, Wonder](https://pz.harvard.edu/resources/see-think-wonder) separates observation from interpretation. | Mark what a chart actually shows before explaining why it changed. |
-| [Kialo Edu](https://support.kialo-edu.com/en/hc/tips-for-students/) connects each argument to the claim it supports or challenges. | Pin a disagreement to one sentence in a proposal so the team can see where opinions split. |
-| [Metaculus](https://www.metaculus.com/faq/) lets forecasters compare predictions under two possible conditions. | Write down what you expect if you take a job and if you turn it down. Later, check the path you took. |
-
-There’s a wrinkle in the team idea. [Kialo reports duplicate arguments in fast group discussions](https://support.kialo-edu.com/en/hc/using-kialo-with-large-groups-of-students/). One design worth exploring is letting people strengthen an existing point before adding a new one.
-
-**You** — The prediction idea is close. I edit videos. I keep quoting two days for jobs that take four.
-
-**Codex** — That gives us a moment to work with, just before you send a quote. I looked into how people estimate unfamiliar projects. [One forecasting method](https://www.gov.uk/government/publications/optimism-bias-and-contingency-at-homes-england/optimism-bias-and-contingency-at-homes-england-accessible-version) starts with actual results from similar jobs. You could put past editing times beside the new estimate. Another possibility is to flag what might change the scope, like an extra round of revisions. What do you have in front of you when you write a quote?
-
-**You** — A private spreadsheet with the estimates and actual hours. I’d like to see three similar edits beside the number I’m about to send.
-
-**Codex** — Keep the client’s quote clean. In your private sheet, pick three comparable edits and show their actual hours beside your estimate. You can revise the number or keep it. The first thing to learn is whether the comparison catches work you forgot to include.
-
-**You** — That’s the experience I want. How would you build it?
-
-**Codex** — Start with a lookup in the existing sheet and choose the three jobs yourself. Automatic matching saves a step, but it needs consistent labels for footage length and revision rounds. Try the manual version on your next few quotes. Track whether you use it, what changes, and how close the estimates come to the final hours. If finding matches is the part you skip, automate that next.
+The conversation is fictional. The three brainstorming methods are real.
 
 <p>
-  <img src="docs/03-focus.png" width="48%" alt="An editor who underestimates jobs wants to compare actual hours from similar edits before sending a quote.">
-  <img src="docs/04-try-it.png" width="48%" alt="Compare a manual lookup in the editor’s sheet with automatic matching. Scan the code to try the skill.">
+  <img src="docs/01-out-of-the-box.png" width="48%" alt="A team asks Codex for an AI brainstorming tool that helps them come up with more creative ideas.">
+  <img src="docs/02-explore.png" width="48%" alt="Try faster sketches, private notes, or small groups. What if the first idea crowds out the rest?">
 </p>
 
-## What to expect
+**You** — I want to build an AI brainstorming tool that helps teams come up with more creative ideas. I work with a concert promoter. Our first prototype generates twenty suggestions as soon as we enter a brief.
 
-- **Research first.** Codex checks comparable products, first-hand accounts and other approaches. It separates what a source supports from what it proposes.
-- **Room to explore.** Bring A and B and it will look for C through G or more where they make sense. Your own idea can still win. New information can reopen the search.
-- **A conversation that follows your lead.** You can react in a sentence. Codex asks one question at a time only when your answer would change the next step. Some turns need no question at all.
-- **Two decisions, in order.** First settle what someone should be able to do. Then weigh the architecture, cost and tradeoffs. If a constraint changes the experience, revisit it.
+**Codex** — Your prototype changes how many ideas the team starts with. I found three ways to change how those ideas take shape.
 
-You can stop at ideas, ask for a recommendation, or go all the way to architecture. The skill works on its own. Building, testing in the real world and contacting people are separate decisions.
+| What people already do | What your tool could try |
+| --- | --- |
+| [Google’s Crazy 8’s](https://designsprintkit.withgoogle.com/methodology/phase3-sketch/crazy-8s) gives each person eight minutes to sketch eight distinct ideas. | Run short rounds. Each time, ask for a different approach to the same brief. |
+| [Miro’s private mode](https://help.miro.com/hc/en-us/articles/9794413310482-Private-mode) hides sticky notes until the group is ready to reveal them. | Give everyone time to write down a first thought before seeing anyone else’s. |
+| [1-2-4-All](https://www.liberatingstructures.com/1-2-4-all) moves from individual reflection to pairs, groups of four and the whole room. | Give a rough idea a chance to grow with one other person before a group discussion. |
 
-## What changed for you?
+AI could also introduce a constraint like “What if you had no ad budget?” or speak from the perspective of someone who has never been to a show. There’s another possibility worth checking. What if the first idea is crowding out the rest?
 
-[Leave a short note](https://github.com/jaxon221/out-of-the-box/issues/new?template=feedback.md) about a possibility you hadn’t considered, something you chose to keep, or a moment Codex jumped to a conclusion. Issues are public. Leave out private details.
+**You** — That sounds familiar. Once our creative director speaks, everyone starts pitching variations on the same thing.
+
+## First decision · What should the team experience?
+
+**Codex** — How did your last brainstorm start?
+
+**You** — The brief was “How do we get first-timers to our next show?” Our director said, “Let’s shoot a short video.” We spent the next hour deciding how to shoot it.
+
+**Codex** — Even a great suggestion from AI could take over the room the same way. Try putting just the brief on screen. Give everyone, including the director, two quiet minutes to write privately. Reveal every idea together. What would you want AI to do at that point?
+
+**You** — Group related ideas so we can talk about them. Keep the odd ones visible, too.
+
+**Codex** — Then show every original note first. Three video pitches might sit together, while “Bring a friend for free” and “Play a pop-up gig” each get their own space. You can test this with folded paper. See how many different ways of reaching first-timers the team considers before choosing one.
+
+## Second decision · Which architecture fits the room?
+
+**You** — That’s the flow I want. We meet in one room with a big screen. Everyone has a phone, and nobody wants to install anything.
+
+**Codex** — For one trial, use a form and project the responses after two minutes. The host can group them by hand. If you already have a whiteboard with private notes, try that too. A temporary web room takes more work to build, but it could handle the timer, the reveal and the handoff to AI without an install.
+
+**You** — We run this every week. Let’s use the web room. I want people to scan a code and start writing.
+
+**Codex** — The host displays the brief and a QR code. Each person scans it to join in a phone browser without signing up. The server holds the notes until the host reveals them after two minutes. The screen shows every note immediately. AI suggests groups afterward, so even if it’s slow or wrong, the team can still discuss the full set.
+
+<p>
+  <img src="docs/03-focus.png" width="48%" alt="The director’s short video pitch took over the last meeting. This time everyone writes privately for two minutes before sharing ideas together.">
+  <img src="docs/04-try-it.png" width="48%" alt="Phones join a temporary web room. The host reveals the notes on one screen, then AI groups them. The closing line describes designing two minutes of silence.">
+</p>
+
+> We started by building an AI that could generate more ideas.
+>
+> **We ended up designing two minutes of silence.**
+
+## Bring your own idea
+
+A rough idea, two competing options or a recurring frustration are all enough to start. When a new detail changes the problem, Codex can reopen the search. It asks one question at a time when the answer matters. Some turns need no questions at all.
+
+[What did you see differently?](https://github.com/jaxon221/out-of-the-box/issues/new?template=feedback.md) A sentence about a new possibility, a decision you kept or a moment Codex jumped ahead is plenty. Issues are public. Please omit private details.
